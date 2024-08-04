@@ -68,6 +68,7 @@
           <el-table-column align="center" min-width="20%" label="操作">
             <template slot-scope="scope">
               <el-button size="mini" plain @click="handleDownload(scope.row)">下载</el-button>
+              <el-button size="mini" plain @click="handlePreview(scope.row)">预览</el-button>
             </template>
           </el-table-column>
         </el-table>
@@ -171,6 +172,21 @@ export default {
       a.setAttribute('target', '_blank')
       a.setAttribute('href', process.env.VUE_APP_BASE_API + url)
       a.click()
+    },
+    // 文件预览处理
+    async handlePreview(row) {
+      var name = row.fileOriginName;
+      var filePath = row.filePath;
+      var url = process.env.VUE_APP_BASE_API + filePath;
+      const response = await fetch(url);
+      if(response.status === 200){
+        const blob = await response.blob()
+        var objectURL = window.URL.createObjectURL(blob);
+        var openUrl = window.location.origin + '/fileViewer/index.html' + '?name=' + name + '&url=' + objectURL
+        window.open(openUrl);
+      } else {
+        this.$message.error("文件不存在！")
+      }
     },
   },
 
