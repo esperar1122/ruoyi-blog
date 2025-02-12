@@ -19,7 +19,8 @@
 
 **支持多种编辑器：** Markdown 编辑器 CherryMarkdown ； 富文本编辑器 Quill、 Tinymce，支持标签分类检索，支持移动端和小程序
 
-在线文档：[https://ning310975876.gitee.io/docsify/](https://ning310975876.gitee.io/docsify/)
+在线文档1：[https://310975876.github.io/docsify/](https://310975876.github.io/docsify/)
+在线文档2：[https://ning310975876.gitee.io/docsify/](https://ning310975876.gitee.io/docsify/)
 
 👍👍 感谢若依❤️❤️ 
 
