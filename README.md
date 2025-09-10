@@ -22,7 +22,7 @@
 在线文档1：[https://310975876.github.io/docsify/](https://310975876.github.io/docsify/)
 在线文档2：[https://ning310975876.gitee.io/docsify/](https://ning310975876.gitee.io/docsify/)
 
-==**为解决SEO问题，使用Nuxt重构了一版，有需要请自取：https://gitee.com/Ning310975876/ruo-yi-vue-blog-nuxt**==
+**为解决SEO问题，使用Nuxt重构了一版，有需要请自取：https://gitee.com/Ning310975876/ruo-yi-vue-blog-nuxt**
 
 👍👍 感谢若依❤️❤️ 
 
