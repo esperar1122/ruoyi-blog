@@ -22,6 +22,8 @@
 在线文档1：[https://310975876.github.io/docsify/](https://310975876.github.io/docsify/)
 在线文档2：[https://ning310975876.gitee.io/docsify/](https://ning310975876.gitee.io/docsify/)
 
+<font color='#FF0000'>为解决SEO问题，使用Nuxt重构了一般版，有需要请自取：</font>https://gitee.com/Ning310975876/ruo-yi-vue-blog-nuxt
+
 👍👍 感谢若依❤️❤️ 
 
 **RuoYi-Vue** 是一个 Java EE 企业级快速开发平台，基于经典技术组合（Spring Boot、Spring Security、MyBatis、Jwt、Vue），内置模块如：部门管理、角色用户、菜单及按钮授权、数据权限、系统参数、日志管理、代码生成等。在线定时任务配置；支持集群，支持多数据源，支持分布式事务。
