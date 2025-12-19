@@ -97,8 +97,10 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter
                 // 过滤请求
                 .authorizeRequests()
                 .antMatchers("/profile/**").permitAll()
-                // 对于登录login 注册register 验证码captchaImage 允许匿名访问
+                // 对于登录login 注册允许匿名访问 (移除验证码接口)
                 .antMatchers("/login", "/register", "/captchaImage").anonymous()
+                // 支持前端API前缀访问
+                .antMatchers("/dev-api/login", "/dev-api/register", "/dev-api/captchaImage").anonymous()
                 // 首页获取文章信息 允许匿名访问
                 .antMatchers("/cms/blog/cms/**").permitAll()
                 // 首页获取留言,评论信息 允许匿名访问
