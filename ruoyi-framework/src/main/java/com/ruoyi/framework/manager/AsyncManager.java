@@ -24,6 +24,11 @@ public class AsyncManager
     private ScheduledExecutorService executor = SpringUtils.getBean("scheduledExecutorService");
 
     /**
+     * 线程池是否已关闭的标志
+     */
+    private volatile boolean isShutdown = false;
+
+    /**
      * 单例模式
      */
     private AsyncManager(){}
@@ -37,12 +42,25 @@ public class AsyncManager
 
     /**
      * 执行任务
-     * 
+     *
      * @param task 任务
      */
     public void execute(TimerTask task)
     {
-        executor.schedule(task, OPERATE_DELAY_TIME, TimeUnit.MILLISECONDS);
+        // 首先检查自定义的关闭标志，这是最快的检查
+        if (isShutdown) {
+            return;
+        }
+
+        try {
+            // 再次检查线程池状态
+            if (executor.isShutdown() || executor.isTerminated()) {
+                return;
+            }
+            executor.schedule(task, OPERATE_DELAY_TIME, TimeUnit.MILLISECONDS);
+        } catch (Exception e) {
+            // 线程池已关闭，忽略任务
+        }
     }
 
     /**
@@ -50,6 +68,8 @@ public class AsyncManager
      */
     public void shutdown()
     {
+        // 首先设置关闭标志，防止新任务提交
+        isShutdown = true;
         Threads.shutdownAndAwaitTermination(executor);
     }
 }

@@ -39,12 +39,12 @@
 ## 📋 系统需求
 
 ### 后端环境
-- **JDK** >= 1.8
+- **JDK** >= 1.8 (推荐 17+)
 - **MySQL** >= 5.7
 - **Maven** >= 3.0
 
 ### 前端环境
-- **Node.js** >= 12
+- **Node.js** >= 14
 - **npm** >= 6.0
 
 ## 🛠️ 技术架构
@@ -65,22 +65,7 @@
 
 ## 🚀 快速开始
 
-### 1. 克隆项目
-```bash
-git clone https://github.com/esperar1122/ruoyi-blog.git
-cd ruo-yi-vue-blog
-```
-
-### 2. 数据库初始化
-```bash
-# 创建数据库
-CREATE DATABASE ry_vue_blog CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-
-# 导入SQL脚本
-# 执行 ruoyi-ui/sql/ry_vue_blog.sql
-```
-
-### 3. 后端启动
+### 1. 后端启动
 ```bash
 # 进入后端项目
 cd ruoyi-admin
@@ -90,7 +75,7 @@ cd ruoyi-admin
 mvn spring-boot:run
 ```
 
-### 4. 前端启动
+### 2. 前端启动
 ```bash
 # 进入前端项目
 cd ruoyi-ui
@@ -104,7 +89,7 @@ npm run dev
 
 ### 5. 访问系统
 - 前端访问地址：http://localhost:80
-- 后端API地址：http://localhost:8080
+- 后端API地址：http://localhost:13601
 
 **默认账号**：`admin / admin123`
 
@@ -160,7 +145,7 @@ spring:
   datasource:
     druid:
       master:
-        url: jdbc:mysql://localhost:3306/ry_vue_blog?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
+        url: jdbc:mysql://localhost:3306/blog?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8
         username: root
         password: your_password
 ```
@@ -223,6 +208,20 @@ ruoyi:
 ## 📄 开源协议
 
 本项目采用 [MIT License](LICENSE) 开源协议。
+
+## 📝 更新日志
+
+### v3.8.0 (2025-12-20)
+- ✅ **修复线程池问题** - 优化AsyncManager线程池关闭机制，解决应用关闭时的任务拒绝异常
+- 🔧 **更新端口配置** - 后端端口调整为13601，前端代理配置同步更新
+- ⚡ **性能优化** - 改进异步任务管理，提升系统稳定性
+- 📦 **依赖更新** - 更新Spring Boot到2.5.6版本
+
+### v3.7.0 (2024-01-01)
+- 🚫 **移除Redis依赖** - 完全移除Redis依赖，使用内置缓存替代
+- 🔓 **简化认证** - 移除验证码，简化用户登录流程
+- 📚 **CMS博客功能** - 完整的博客内容管理系统
+- 🛠️ **代码优化** - 优化代码结构，提升可维护性
 
 ## 🙏 致谢
 
