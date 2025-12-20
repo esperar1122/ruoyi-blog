@@ -1,7 +1,6 @@
 <!-- _navbar.md -->
 
-* [🐮🐮 Ning's Blog](https://www.cnblogs.com/Ning-Blog/)
-* [❤️❤️ Ning专栏](https://gitee.com/Ning310975876)
+* [Esperar](https://github.com/esperar1122/)
 * Translations
 
   * [:cn:  中文](/)

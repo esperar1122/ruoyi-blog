@@ -6,8 +6,8 @@
 
 > 一个简单的博客网站。
 
-- 简单、轻便 (感谢 ruoyi 平台)
+- 简单、轻便 (基于 ruoyi 平台)
 
-[Gitee](https://gitee.com/Ning310975876/ruo-yi-vue-blog)
+[Github](https://github.com/esperar1122/ruoyi-blog)
 [Get Started](#介绍)
 

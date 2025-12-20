@@ -207,7 +207,12 @@ public class CmsCommentServiceImpl implements ICmsCommentService
             Long blogId = comment.getBlogId();
             if (blogId!=null){
                 CmsBlog blog = cmsBlogMapper.selectCmsBlogById(blogId);
-                comment.setBlogTitle(blog.getTitle());
+                if (blog != null) {
+                    comment.setBlogTitle(blog.getTitle());
+                } else {
+                    // 博客已被删除，设置默认值
+                    comment.setBlogTitle("(文章已删除)");
+                }
             }
         }
         //排序
